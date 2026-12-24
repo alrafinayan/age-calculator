@@ -1,0 +1,10 @@
+{
+  "name": "age-calculator",
+  "version": "1.0.0",
+  "description": "Exact age in years, months and days, with age-limit checks for job applications.",
+  "main": "src/age.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["age-calculator", "javascript", "bangladesh", "jobs"],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
